@@ -1,0 +1,12 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/nav_graph" app:startDestination="@id/homeFragment">
+    <fragment android:id="@+id/homeFragment" android:name="com.hastakala.shop.ui.HomeFragment">
+        <action android:id="@+id/to_quickBill" app:destination="@id/quickBillFragment" />
+    </fragment>
+    <fragment android:id="@+id/quickBillFragment" android:name="com.hastakala.shop.ui.QuickBillFragment">
+        <argument android:name="itemId" app:argType="long" />
+    </fragment>
+    <fragment android:id="@+id/analyticsFragment" android:name="com.hastakala.shop.ui.AnalyticsFragment" />
+    <fragment android:id="@+id/alertsFragment" android:name="com.hastakala.shop.ui.AlertFragment" />
+    <fragment android:id="@+id/logFragment" android:name="com.hastakala.shop.ui.LogFragment" />
+</navigation>
